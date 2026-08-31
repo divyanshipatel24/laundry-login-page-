@@ -1,0 +1,82 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Container setup */
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Left section */
+.left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #00aaff;
+}
+
+.left img {
+  max-width: 80%;
+  height: auto;
+}
+
+/* Right section */
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f9f9f9;
+}
+
+/* Login form */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 300px;
+}
+
+.login-form h2 {
+  color: #333;
+}
+
+.login-form p {
+  color: #666;
+}
+
+.login-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.login-form button {
+  padding: 10px;
+  background: #00aaff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background: #0088cc;
+}
+
+.forgot {
+  font-size: 0.9em;
+  color: #00aaff;
+  text-decoration: none;
+}
+
+.register {
+  font-size: 0.9em;
+  text-align: center;
+}
